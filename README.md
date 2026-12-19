@@ -1,17 +1,44 @@
-# meal_recipes
 
-A new Flutter project.
+# Meal Recipes - Flutter
 
-## Getting Started
+## Laboratory Exercise 2
 
-This project is a starting point for a Flutter application.
+A Flutter application for browsing recipes using TheMealDB API.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Browse meal categories
+- Search categories
+- Display meals in a grid layout
+- Search meals within a selected category
+- View detailed recipes
+- Ingredients and cooking instructions
+- YouTube video links
+- Random recipe
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies
+
+- Flutter
+- Dart
+- REST API
+- TheMealDB
+- HTTP
+- URL Launcher
+
+## Screenshots
+
+### Categories
+<img src="screenshots/Meal1.png" width="300">
+
+### Meals by Category
+<img src="screenshots/Meal2.png" width="300">
+
+### Recipe Details
+<img src="screenshots/Meal3.png" width="300">
+
+## Run the application
+
+```bash
+flutter pub get
+flutter run -d chrome
+```
