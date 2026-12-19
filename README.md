@@ -28,13 +28,14 @@ A Flutter application for browsing recipes using TheMealDB API.
 ## Screenshots
 
 ### Categories
-<img src="screenshots/Meal1.png" width="300">
+<img src="lib/screenshots/Meal1.png" width="300">
 
 ### Meals by Category
-<img src="screenshots/Meal2.png" width="300">
+<img src="lib/screenshots/Meal2.png" width="300">
 
 ### Recipe Details
-<img src="screenshots/Meal3.png" width="300">
+<img src="lib/screenshots/Meal3.png" width="300">
+
 
 ## Run the application
 
