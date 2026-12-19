@@ -38,7 +38,7 @@ Flutter application developed for Laboratory Exercises 2 and 3.
 
 ### Meals with Favorite Buttons
 
-<img src="lib/screenshots/buttons" width="300">
+<img src="lib/screenshots/fav_recipe.png" width="300">
 
 ### Recipe Notification
 
