@@ -1,17 +1,52 @@
-# meal_recipes
 
-A new Flutter project.
+# Meal Recipes App
 
-## Getting Started
+Flutter application developed for Laboratory Exercises 2 and 3.
 
-This project is a starting point for a Flutter application.
+## Laboratory Exercise 2
 
-A few resources to get you started if this is your first Flutter project:
+- Browse meal categories
+- Search categories and meals
+- View recipe details, ingredients and instructions
+- Watch YouTube recipe tutorials
+- Discover random recipes
+- Integration with TheMealDB API
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Laboratory Exercise 3
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Add and remove favorite recipes
+- Dedicated favorites screen
+- Persistent storage with SharedPreferences
+- State management using Provider
+- Firebase integration
+- Firebase Cloud Messaging notifications
+
+## Technologies
+
+- Flutter
+- Dart
+- TheMealDB API
+- Firebase
+- Provider
+- SharedPreferences
+
+## Screenshots
+
+### Favorite Recipes
+
+<img src="lib/screenshots/favorites.png" width="300">
+
+### Meals with Favorite Buttons
+
+<img src="lib/screenshots/buttons" width="300">
+
+### Recipe Notification
+
+<img src="lib/screenshots/noti.png" width="300">
+
+## Running the Application
+
+```bash
+flutter pub get
+flutter run -d chrome --web-port=8080
+```
