@@ -1,9 +1,28 @@
 
 import 'package:flutter/material.dart';
-import 'screens/categories_screen.dart';
+import 'package:provider/provider.dart';
+import 'package:firebase_core/firebase_core.dart';
 
-void main() {
-  runApp(const MyApp());
+import 'firebase_options.dart';
+import 'screens/categories_screen.dart';
+import 'services/favorites_service.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+
+  final favoritesService = FavoritesService();
+  await favoritesService.loadFavorites();
+
+  runApp(
+    ChangeNotifierProvider(
+      create: (context) => favoritesService,
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -19,7 +38,6 @@ class MyApp extends StatelessWidget {
           seedColor: Colors.deepOrange,
         ),
         useMaterial3: true,
-        scaffoldBackgroundColor: const Color(0xFFFFF8F2),
       ),
       home: const CategoriesScreen(),
     );

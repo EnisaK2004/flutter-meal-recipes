@@ -1,10 +1,14 @@
 
 import 'package:flutter/material.dart';
+
 import '../models/category.dart';
 import '../services/meal_service.dart';
+import '../services/notification_service.dart';
 import '../widgets/category_card.dart';
+
 import 'meals_screen.dart';
 import 'meal_detail_screen.dart';
+import 'favorites_screen.dart';
 
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key});
@@ -27,6 +31,7 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
     categoriesFuture = service.getCategories();
   }
 
+  // Open random recipe
   void openRandomMeal() {
     Navigator.push(
       context,
@@ -35,6 +40,21 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
             const MealDetailScreen(random: true),
       ),
     );
+  }
+
+  // Open favorite recipes
+  void openFavorites() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const FavoritesScreen(),
+      ),
+    );
+  }
+
+  // Enable Firebase notifications
+  Future<void> enableNotifications() async {
+    await NotificationService().initialize(context);
   }
 
   @override
@@ -46,9 +66,19 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
         foregroundColor: Colors.white,
         actions: [
           IconButton(
-            onPressed: openRandomMeal,
+            icon: const Icon(Icons.favorite),
+            tooltip: 'Favorites',
+            onPressed: openFavorites,
+          ),
+          IconButton(
             icon: const Icon(Icons.shuffle),
             tooltip: 'Random recipe',
+            onPressed: openRandomMeal,
+          ),
+          IconButton(
+            icon: const Icon(Icons.notifications),
+            tooltip: 'Enable notifications',
+            onPressed: enableNotifications,
           ),
         ],
       ),
@@ -89,9 +119,11 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
                 }
 
                 final categories = (snapshot.data ?? [])
-                    .where((category) =>
-                        category.name.toLowerCase().contains(
-                            searchQuery.toLowerCase()))
+                    .where(
+                      (category) => category.name
+                          .toLowerCase()
+                          .contains(searchQuery.toLowerCase()),
+                    )
                     .toList();
 
                 if (categories.isEmpty) {
