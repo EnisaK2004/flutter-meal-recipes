@@ -35,6 +35,7 @@ A Flutter application for browsing recipes using TheMealDB API.
 
 ### Recipe Details
 <img src="lib/screenshots/Meal3.png" width="300">
+
 ### Random Recipe
 
 <img src="lib/screenshots/Meal4.png" width="300">
