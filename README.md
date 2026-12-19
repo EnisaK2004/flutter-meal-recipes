@@ -52,16 +52,6 @@ A Flutter application for browsing recipes using TheMealDB API.
 - Recipe reminder notifications
 - State management using Provider
 
-### Screenshots
-
-#### Favorite Recipes
-<img src="lib/screenshots/favorites.png" width="300">
-
-#### Meals with Favorite Buttons
-<img src="lib/screenshots/fav_recipe.png" width="300">
-
-#### Recipe Notification
-<img src="lib/screenshots/noti" width="300">
 
 
 
